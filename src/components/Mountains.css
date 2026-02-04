@@ -1,0 +1,65 @@
+.mountains {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.mountains img {
+  position: absolute;
+  bottom: 0;
+  width: 80rem;
+  height: 30rem;
+  opacity: 0;
+}
+
+.left-mountain {
+  left: 0;
+  animation: slideFromLeft 1.4s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.right-mountain {
+  right: 0;
+  animation: slideFromRight 1.4s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.centerHome {
+  left: 50%;
+  transform: translateX(-50%);
+  animation: riseUp 1.2s ease forwards;
+  animation-delay: 0.8s;
+}
+
+@keyframes slideFromLeft {
+  from {
+    transform: translateX(-120px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    transform: translateX(120px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes riseUp {
+  from {
+    transform: translate(-50%, 80px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}

@@ -1,23 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Mountains from "./components/Mountains";
+import "./App.css";
+import homeBg from "./assets/home11.png";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div
+      className="App"
+      style={{
+        minHeight: "100vh",
+        background: `url(${homeBg}) no-repeat center / cover`,
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      <Navbar />
+      <Hero />
+      <Mountains />
     </div>
   );
 }
